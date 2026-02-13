@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated outputs
+checkpoints/
+results/
+
+# Not for repo
+explorer/
+paper/
+VERIFICATION-REPORT.md
+
+# LaTeX artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
